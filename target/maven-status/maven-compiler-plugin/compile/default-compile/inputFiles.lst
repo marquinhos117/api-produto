@@ -1,0 +1,8 @@
+C:\Users\user\Documents\padroes-projeto\andamento\backend\gestao-produtos\src\main\java\com\gestaoprodutos\controller\ProdutoController.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\gestao-produtos\src\main\java\com\gestaoprodutos\exceptions\ExceptionResponse.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\gestao-produtos\src\main\java\com\gestaoprodutos\exceptions\ProdutoNaoEncontradoException.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\gestao-produtos\src\main\java\com\gestaoprodutos\GestaoProdutosApplication.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\gestao-produtos\src\main\java\com\gestaoprodutos\handle\CustomExceptionHandler.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\gestao-produtos\src\main\java\com\gestaoprodutos\model\Produto.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\gestao-produtos\src\main\java\com\gestaoprodutos\repository\ProdutoRepository.java
+C:\Users\user\Documents\padroes-projeto\andamento\backend\gestao-produtos\src\main\java\com\gestaoprodutos\services\ProdutoService.java

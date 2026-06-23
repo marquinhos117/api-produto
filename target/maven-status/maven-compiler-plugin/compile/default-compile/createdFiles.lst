@@ -1,0 +1,8 @@
+com\gestaoprodutos\exceptions\ProdutoNaoEncontradoException.class
+com\gestaoprodutos\GestaoProdutosApplication.class
+com\gestaoprodutos\handle\CustomExceptionHandler.class
+com\gestaoprodutos\exceptions\ExceptionResponse.class
+com\gestaoprodutos\services\ProdutoService.class
+com\gestaoprodutos\repository\ProdutoRepository.class
+com\gestaoprodutos\model\Produto.class
+com\gestaoprodutos\controller\ProdutoController.class
